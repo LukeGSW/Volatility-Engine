@@ -1,34 +1,34 @@
 {
-  "generated_utc": "2026-12-11T16:05:23+00:00",
+  "generated_utc": "2026-12-12T15:22:01+00:00",
   "rows": 4834,
   "first": "2007-11-13",
   "last": "2026-12-11",
   "series": {
     "VIX": {
-      "cboe_bars": 9335,
+      "cboe_bars": 9336,
       "eodhd_bars": 9339,
       "merged_bars": 9339,
-      "cboe_last": "2026-12-10",
+      "cboe_last": "2026-12-11",
       "eodhd_last": "2026-12-11",
       "first": "1990-01-02",
       "last": "2026-12-11",
       "divergences": 0
     },
     "VIX3M": {
-      "cboe_bars": 4334,
+      "cboe_bars": 4335,
       "eodhd_bars": 4812,
       "merged_bars": 4812,
-      "cboe_last": "2026-12-10",
+      "cboe_last": "2026-12-11",
       "eodhd_last": "2026-12-11",
       "first": "2007-11-13",
       "last": "2026-12-11",
       "divergences": 1
     },
     "VVIX": {
-      "cboe_bars": 5165,
+      "cboe_bars": 5166,
       "eodhd_bars": 5176,
       "merged_bars": 5176,
-      "cboe_last": "2026-12-10",
+      "cboe_last": "2026-12-11",
       "eodhd_last": "2026-12-11",
       "first": "2006-03-06",
       "last": "2026-12-11",
@@ -45,23 +45,23 @@
       "divergences": 0
     },
     "VIX9D": {
-      "cboe_bars": 4008,
+      "cboe_bars": 4009,
       "eodhd_bars": 4010,
       "merged_bars": 4010,
-      "cboe_last": "2026-12-10",
+      "cboe_last": "2026-12-11",
       "eodhd_last": "2026-12-11",
       "first": "2011-01-03",
       "last": "2026-12-11",
       "divergences": 37
     },
     "SKEW": {
-      "cboe_bars": 9288,
-      "eodhd_bars": 9310,
-      "merged_bars": 9311,
-      "cboe_last": "2026-12-10",
-      "eodhd_last": "2026-12-10",
+      "cboe_bars": 9289,
+      "eodhd_bars": 9311,
+      "merged_bars": 9312,
+      "cboe_last": "2026-12-11",
+      "eodhd_last": "2026-12-11",
       "first": "1990-01-02",
-      "last": "2026-12-10",
+      "last": "2026-12-11",
       "divergences": 314
     },
     "MOVE": {
@@ -76,12 +76,12 @@
     },
     "VXN": {
       "cboe_bars": 0,
-      "eodhd_bars": 6511,
-      "merged_bars": 6511,
+      "eodhd_bars": 6512,
+      "merged_bars": 6512,
       "cboe_last": null,
-      "eodhd_last": "2026-12-10",
+      "eodhd_last": "2026-12-11",
       "first": "2001-01-23",
-      "last": "2026-12-10",
+      "last": "2026-12-11",
       "divergences": 0
     },
     "OVX": {

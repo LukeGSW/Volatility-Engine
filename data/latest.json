@@ -1,10 +1,10 @@
 {
   "asof": "2026-12-11",
-  "generated_utc": "2026-12-11T16:05:26+00:00",
+  "generated_utc": "2026-12-12T15:22:03+00:00",
   "freshness": {
     "is_fresh": true,
     "last_data_date": "2026-12-11",
-    "expected_session": "2026-12-10",
+    "expected_session": "2026-12-11",
     "lag_days": 0
   },
   "data_quality": {
@@ -26,48 +26,48 @@
   },
   "regime": {
     "date": "2026-12-11",
-    "regime_idx": 2,
-    "regime_label": "Stress / Backwardation",
-    "stress_score": 0.7164,
-    "vix": 25.58,
-    "vix3m": 25.56,
-    "vix9d": 26.96,
-    "vvix": 116.04,
-    "ts_ratio": 1.0008,
-    "ts_short": 1.0539,
-    "vix_rank": 0.9266,
-    "vvix_rank": 0.8968,
-    "vvix_z": 1.554,
-    "vix_range": 11.73,
-    "realized_vol": 25.86,
-    "vrp_proxy": -0.28,
-    "vrp_proxy_rank": 0.1607,
+    "regime_idx": 1,
+    "regime_label": "Transizione / Elevato",
+    "stress_score": 0.5078,
+    "vix": 23.25,
+    "vix3m": 24.22,
+    "vix9d": 23.29,
+    "vvix": 106.25,
+    "ts_ratio": 0.96,
+    "ts_short": 1.0017,
+    "vix_rank": 0.8591,
+    "vvix_rank": 0.7659,
+    "vvix_z": 0.842,
+    "vix_range": 22.67,
+    "realized_vol": 26.17,
+    "vrp_proxy": -2.92,
+    "vrp_proxy_rank": 0.0893,
     "flags": {
-      "term_structure": 0.6719,
-      "vix_level": 0.9266,
-      "vvix": 0.8968,
-      "trend": 0.3513
+      "term_structure": 0.3997,
+      "vix_level": 0.8591,
+      "vvix": 0.7659,
+      "trend": 0.0
     },
-    "days_in_regime": 2,
-    "prev_regime_label": "Transizione / Elevato",
-    "prev_regime_days": 6
+    "days_in_regime": 1,
+    "prev_regime_label": "Calmo / Contango",
+    "prev_regime_days": 3
   },
   "vrp": {
     "latest": {
       "method": "EGARCH(1,1,1)-t [sim]",
-      "vix": 25.58,
+      "vix": 23.25,
       "egarch_cond_ann": 28.99,
-      "egarch_fwd_ann": 25.46,
+      "egarch_fwd_ann": 25.48,
       "egarch_longrun_ann": 16.81,
-      "har_fwd_ann": 21.92,
-      "consensus_fwd_ann": 23.69,
-      "vrp_egarch": 0.12,
-      "vrp_har": 3.66,
-      "vrp_consensus": 1.89,
-      "vrp": 1.89,
+      "har_fwd_ann": 23.27,
+      "consensus_fwd_ann": 24.37,
+      "vrp_egarch": -2.23,
+      "vrp_har": -0.02,
+      "vrp_consensus": -1.12,
+      "vrp": -1.12,
       "agree": true,
-      "vrp_proxy": -0.28,
-      "vrp_rank": 0.1607,
+      "vrp_proxy": -2.92,
+      "vrp_rank": 0.0893,
       "state": "compresso",
       "rv_estimator": "gk"
     }
@@ -128,8 +128,8 @@
   },
   "forecast": {
     "horizon_primary": 20,
-    "p_up_primary": 0.2207,
-    "p_up_primary_raw": 0.2207,
+    "p_up_primary": 0.2913,
+    "p_up_primary_raw": 0.2913,
     "calibrated": false,
     "calibrated_by_horizon": {
       "5": false,
@@ -140,32 +140,32 @@
     "direction": "VIX giu'",
     "per_horizon": {
       "5": {
-        "p_up": 0.2965,
-        "p_up_raw": 0.2965,
-        "p_cond": 0.2965,
+        "p_up": 0.3524,
+        "p_up_raw": 0.3524,
+        "p_cond": 0.3524,
         "p_prior": 0.4783,
-        "bucket": "high|backw",
-        "n_bucket": 363,
+        "bucket": "high|contango",
+        "n_bucket": 528,
         "direction": "VIX giu'",
         "calibrated": false
       },
       "10": {
-        "p_up": 0.259,
-        "p_up_raw": 0.259,
-        "p_cond": 0.259,
+        "p_up": 0.2959,
+        "p_up_raw": 0.2959,
+        "p_cond": 0.2959,
         "p_prior": 0.5072,
-        "bucket": "high|backw",
-        "n_bucket": 363,
+        "bucket": "high|contango",
+        "n_bucket": 526,
         "direction": "VIX giu'",
         "calibrated": false
       },
       "20": {
-        "p_up": 0.2207,
-        "p_up_raw": 0.2207,
-        "p_cond": 0.2207,
+        "p_up": 0.2913,
+        "p_up_raw": 0.2913,
+        "p_cond": 0.2913,
         "p_prior": 0.4493,
-        "bucket": "high|backw",
-        "n_bucket": 355,
+        "bucket": "high|contango",
+        "n_bucket": 524,
         "direction": "VIX giu'",
         "calibrated": false
       }
@@ -182,83 +182,83 @@
       "bias": "FLAT",
       "conviction": "NULLA",
       "conviction_score": 1.0,
-      "rationale": "rischio-spike senza edge direzionale netto: niente short vol.",
+      "rationale": "nessun setup: ne' edge direzionale sfruttabile, ne' carry confermato in regime calmo.",
       "vrp_validated": false
     },
     "cond_detail": {
       "5": {
         "base_rate": 0.4608,
-        "bucket": "high|backw",
-        "n": 363
+        "bucket": "high|contango",
+        "n": 528
       },
       "10": {
-        "base_rate": 0.4596,
-        "bucket": "high|backw",
-        "n": 363
+        "base_rate": 0.4594,
+        "bucket": "high|contango",
+        "n": 526
       },
       "20": {
         "base_rate": 0.4549,
-        "bucket": "high|backw",
-        "n": 355
+        "bucket": "high|contango",
+        "n": 524
       }
     }
   },
   "analogues": {
     "5": {
       "horizon": 5,
-      "n": 353,
-      "basis": "percentile VIX 0.93 ±0.10, backwardation",
-      "p10": -36.57,
-      "p25": -24.2,
-      "median": -11.23,
-      "p75": 2.75,
-      "p90": 18.22,
-      "prob_up": 0.2861,
-      "vix_now": 25.58,
+      "n": 644,
+      "basis": "percentile VIX 0.86 ±0.10, contango",
+      "p10": -21.66,
+      "p25": -13.41,
+      "median": -4.43,
+      "p75": 6.38,
+      "p90": 17.4,
+      "prob_up": 0.3835,
+      "vix_now": 23.25,
       "levels": {
-        "p10": 17.75,
-        "p25": 20.08,
-        "median": 22.86,
-        "p75": 26.29,
-        "p90": 30.69
+        "p10": 18.72,
+        "p25": 20.33,
+        "median": 22.24,
+        "p75": 24.78,
+        "p90": 27.67
       }
     },
     "10": {
       "horizon": 10,
-      "n": 353,
-      "basis": "percentile VIX 0.93 ±0.10, backwardation",
-      "p10": -45.61,
-      "p25": -30.84,
-      "median": -16.16,
-      "p75": 0.06,
-      "p90": 26.18,
-      "prob_up": 0.2521,
-      "vix_now": 25.58,
+      "n": 642,
+      "basis": "percentile VIX 0.86 ±0.10, contango",
+      "p10": -28.24,
+      "p25": -19.2,
+      "median": -9.05,
+      "p75": 4.09,
+      "p90": 22.38,
+      "prob_up": 0.3224,
+      "vix_now": 23.25,
       "levels": {
-        "p10": 16.21,
-        "p25": 18.79,
-        "median": 21.76,
-        "p75": 25.6,
-        "p90": 33.24
+        "p10": 17.53,
+        "p25": 19.19,
+        "median": 21.24,
+        "p75": 24.22,
+        "p90": 29.08
       }
     },
     "20": {
       "horizon": 20,
-      "n": 345,
-      "basis": "percentile VIX 0.93 ±0.10, backwardation",
-      "p10": -56.73,
-      "p25": -41.91,
-      "median": -25.21,
-      "p75": -3.81,
-      "p90": 20.87,
-      "prob_up": 0.2145,
-      "vix_now": 25.58,
+      "n": 640,
+      "basis": "percentile VIX 0.86 ±0.10, contango",
+      "p10": -33.85,
+      "p25": -24.89,
+      "median": -14.19,
+      "p75": 4.73,
+      "p90": 20.33,
+      "prob_up": 0.3094,
+      "vix_now": 23.25,
       "levels": {
-        "p10": 14.51,
-        "p25": 16.82,
-        "median": 19.88,
-        "p75": 24.62,
-        "p90": 31.52
+        "p10": 16.57,
+        "p25": 18.13,
+        "median": 20.17,
+        "p75": 24.38,
+        "p90": 28.49
       }
     }
   },
@@ -332,7 +332,7 @@
           "Hit %": 15.2,
           "PF": 0.28,
           "Baseline %": -0.01,
-          "Excess %": -18.51,
+          "Excess %": -18.5,
           "CI low %": -27.57,
           "CI high %": -7.67,
           "p-value": 0.001,
@@ -366,7 +366,7 @@
           "Hit %": 24.4,
           "PF": 0.17,
           "Baseline %": -0.62,
-          "Excess %": -22.79,
+          "Excess %": -22.78,
           "CI low %": -31.65,
           "CI high %": -14.45,
           "p-value": 0.0,
@@ -402,7 +402,7 @@
           "Hit %": 63.8,
           "PF": 1.37,
           "Baseline %": 0.39,
-          "Excess %": 0.12,
+          "Excess %": 0.11,
           "CI low %": -0.74,
           "CI high %": 1.68,
           "p-value": 0.858,
@@ -480,7 +480,7 @@
           "Excess %": 2.39,
           "CI low %": -1.41,
           "CI high %": 6.48,
-          "p-value": 0.239,
+          "p-value": 0.237,
           "Sig": ""
         },
         {
@@ -528,7 +528,7 @@
           "Hit %": 40.9,
           "PF": 1.53,
           "Baseline %": -0.29,
-          "Excess %": 5.14,
+          "Excess %": 5.15,
           "CI low %": -6.73,
           "CI high %": 17.83,
           "p-value": 0.467,
@@ -545,10 +545,10 @@
           "Hit %": 38.1,
           "PF": 0.69,
           "Baseline %": -0.62,
-          "Excess %": -2.78,
+          "Excess %": -2.77,
           "CI low %": -12.65,
           "CI high %": 5.65,
-          "p-value": 0.583,
+          "p-value": 0.586,
           "Sig": ""
         }
       ],

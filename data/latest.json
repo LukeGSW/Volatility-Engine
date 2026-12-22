@@ -1,16 +1,16 @@
 {
-  "asof": "2026-12-18",
-  "generated_utc": "2026-12-19T05:56:23+00:00",
+  "asof": "2026-12-21",
+  "generated_utc": "2026-12-22T07:19:22+00:00",
   "freshness": {
     "is_fresh": true,
-    "last_data_date": "2026-12-18",
-    "expected_session": "2026-12-18",
+    "last_data_date": "2026-12-21",
+    "expected_session": "2026-12-21",
     "lag_days": 0
   },
   "data_quality": {
-    "rows": 4839,
+    "rows": 4840,
     "first": "2007-11-13",
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "anomalies_total": 352,
     "series": [
       "VIX",
@@ -25,49 +25,49 @@
     ]
   },
   "regime": {
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "regime_idx": 0,
     "regime_label": "Calmo / Contango",
-    "stress_score": 0.1418,
-    "vix": 17.39,
-    "vix3m": 20.29,
-    "vix9d": 14.29,
-    "vvix": 87.58,
-    "ts_ratio": 0.8571,
-    "ts_short": 0.8217,
-    "vix_rank": 0.502,
-    "vvix_rank": 0.0813,
-    "vvix_z": -0.812,
-    "vix_range": 23.23,
-    "realized_vol": 25.69,
-    "vrp_proxy": -8.3,
-    "vrp_proxy_rank": 0.0397,
+    "stress_score": 0.1248,
+    "vix": 17.0,
+    "vix3m": 19.89,
+    "vix9d": 14.83,
+    "vvix": 87.38,
+    "ts_ratio": 0.8547,
+    "ts_short": 0.8724,
+    "vix_rank": 0.4405,
+    "vvix_rank": 0.0734,
+    "vvix_z": -0.822,
+    "vix_range": 6.41,
+    "realized_vol": 23.27,
+    "vrp_proxy": -6.27,
+    "vrp_proxy_rank": 0.0496,
     "flags": {
       "term_structure": 0.0,
-      "vix_level": 0.502,
-      "vvix": 0.0813,
+      "vix_level": 0.4405,
+      "vvix": 0.0734,
       "trend": 0.0
     },
-    "days_in_regime": 2,
+    "days_in_regime": 3,
     "prev_regime_label": "Transizione / Elevato",
-    "prev_regime_days": 11
+    "prev_regime_days": 9
   },
   "vrp": {
     "latest": {
       "method": "EGARCH(1,1,1)-t [sim]",
-      "vix": 17.39,
-      "egarch_cond_ann": 24.57,
-      "egarch_fwd_ann": 22.12,
+      "vix": 17.0,
+      "egarch_cond_ann": 22.54,
+      "egarch_fwd_ann": 21.11,
       "egarch_longrun_ann": 16.82,
-      "har_fwd_ann": 20.35,
-      "consensus_fwd_ann": 21.23,
-      "vrp_egarch": -4.73,
-      "vrp_har": -2.96,
-      "vrp_consensus": -3.84,
-      "vrp": -3.84,
+      "har_fwd_ann": 18.75,
+      "consensus_fwd_ann": 19.93,
+      "vrp_egarch": -4.11,
+      "vrp_har": -1.75,
+      "vrp_consensus": -2.93,
+      "vrp": -2.93,
       "agree": true,
-      "vrp_proxy": -8.3,
-      "vrp_rank": 0.0397,
+      "vrp_proxy": -6.27,
+      "vrp_rank": 0.0496,
       "state": "compresso",
       "rv_estimator": "gk"
     }
@@ -75,56 +75,56 @@
   "seasonality": {
     "priors": {
       "5": {
-        "p_up_prior": 0.4928,
-        "hit_rate_raw": 0.4915,
-        "mean_pct": -1.62,
-        "n": 59,
+        "p_up_prior": 0.5079,
+        "hit_rate_raw": 0.5094,
+        "mean_pct": -1.973,
+        "n": 53,
         "tilt": "ribassista (VIX giu')"
       },
       "10": {
-        "p_up_prior": 0.4493,
-        "hit_rate_raw": 0.4407,
-        "mean_pct": -3.115,
-        "n": 59,
+        "p_up_prior": 0.4603,
+        "hit_rate_raw": 0.4528,
+        "mean_pct": -3.296,
+        "n": 53,
         "tilt": "ribassista (VIX giu')"
       },
       "20": {
-        "p_up_prior": 0.5507,
-        "hit_rate_raw": 0.5593,
-        "mean_pct": -1.486,
-        "n": 59,
+        "p_up_prior": 0.5397,
+        "hit_rate_raw": 0.5472,
+        "mean_pct": -1.379,
+        "n": 53,
         "tilt": "ribassista (VIX giu')"
       }
     },
     "scan": {
       "5": {
-        "mean_pct": -1.62,
-        "hit_rate": 0.492,
-        "n": 59
+        "mean_pct": -1.973,
+        "hit_rate": 0.509,
+        "n": 53
       },
       "10": {
-        "mean_pct": -3.115,
-        "hit_rate": 0.441,
-        "n": 59
+        "mean_pct": -3.296,
+        "hit_rate": 0.453,
+        "n": 53
       },
       "20": {
-        "mean_pct": -1.486,
-        "hit_rate": 0.559,
-        "n": 59
+        "mean_pct": -1.379,
+        "hit_rate": 0.547,
+        "n": 53
       },
       "30": {
-        "mean_pct": 8.824,
-        "hit_rate": 0.61,
-        "n": 59
+        "mean_pct": 6.27,
+        "hit_rate": 0.585,
+        "n": 53
       },
       "50": {
-        "mean_pct": 20.783,
-        "hit_rate": 0.695,
-        "n": 59
+        "mean_pct": 24.245,
+        "hit_rate": 0.698,
+        "n": 53
       },
       "consistency": 0.6
     },
-    "current_doy": 352
+    "current_doy": 355
   },
   "forecast": {
     "horizon_primary": 20,
@@ -136,14 +136,14 @@
       "10": false,
       "20": false
     },
-    "calibration_note": "RESPINTA: Brier held-out 0.23779 -> 0.23252 (guadagno +0.00527, CI 95% [-0.00465, +0.01451] include lo zero). Sposterebbe le probabilita' di 6.1% senza guadagno dimostrabile: si usa la probabilita' grezza.",
+    "calibration_note": "RESPINTA: Brier held-out 0.23760 -> 0.23232 (guadagno +0.00528, CI 95% [-0.00295, +0.01403] include lo zero). Sposterebbe le probabilita' di 5.5% senza guadagno dimostrabile: si usa la probabilita' grezza.",
     "direction": "VIX giu'",
     "per_horizon": {
       "5": {
         "p_up": 0.446,
         "p_up_raw": 0.446,
         "p_cond": 0.446,
-        "p_prior": 0.4928,
+        "p_prior": 0.5079,
         "bucket": "mid|contango",
         "n_bucket": 2570,
         "direction": "VIX giu'",
@@ -153,7 +153,7 @@
         "p_up": 0.4578,
         "p_up_raw": 0.4578,
         "p_cond": 0.4578,
-        "p_prior": 0.4493,
+        "p_prior": 0.4603,
         "bucket": "mid|contango",
         "n_bucket": 2569,
         "direction": "VIX giu'",
@@ -163,7 +163,7 @@
         "p_up": 0.4459,
         "p_up_raw": 0.4459,
         "p_cond": 0.4459,
-        "p_prior": 0.5507,
+        "p_prior": 0.5397,
         "bucket": "mid|contango",
         "n_bucket": 2566,
         "direction": "VIX giu'",
@@ -187,17 +187,17 @@
     },
     "cond_detail": {
       "5": {
-        "base_rate": 0.4609,
+        "base_rate": 0.4608,
         "bucket": "mid|contango",
         "n": 2570
       },
       "10": {
-        "base_rate": 0.4597,
+        "base_rate": 0.4596,
         "bucket": "mid|contango",
         "n": 2569
       },
       "20": {
-        "base_rate": 0.4547,
+        "base_rate": 0.4546,
         "bucket": "mid|contango",
         "n": 2566
       }
@@ -206,80 +206,80 @@
   "analogues": {
     "5": {
       "horizon": 5,
-      "n": 855,
-      "basis": "percentile VIX 0.50 ±0.10, contango",
-      "p10": -15.7,
-      "p25": -8.82,
-      "median": -2.05,
-      "p75": 6.59,
-      "p90": 17.91,
-      "prob_up": 0.4257,
-      "vix_now": 17.39,
+      "n": 870,
+      "basis": "percentile VIX 0.44 ±0.10, contango",
+      "p10": -13.98,
+      "p25": -7.78,
+      "median": -1.02,
+      "p75": 7.96,
+      "p90": 18.1,
+      "prob_up": 0.4724,
+      "vix_now": 17.0,
       "levels": {
-        "p10": 14.86,
-        "p25": 15.92,
-        "median": 17.04,
-        "p75": 18.57,
-        "p90": 20.8
+        "p10": 14.78,
+        "p25": 15.73,
+        "median": 16.83,
+        "p75": 18.41,
+        "p90": 20.37
       }
     },
     "10": {
       "horizon": 10,
-      "n": 855,
-      "basis": "percentile VIX 0.50 ±0.10, contango",
-      "p10": -20.56,
-      "p25": -12.05,
-      "median": -2.29,
-      "p75": 8.91,
-      "p90": 23.74,
-      "prob_up": 0.4386,
-      "vix_now": 17.39,
+      "n": 870,
+      "basis": "percentile VIX 0.44 ±0.10, contango",
+      "p10": -17.79,
+      "p25": -9.79,
+      "median": -0.53,
+      "p75": 9.85,
+      "p90": 27.01,
+      "prob_up": 0.4851,
+      "vix_now": 17.0,
       "levels": {
-        "p10": 14.16,
-        "p25": 15.42,
-        "median": 17.0,
-        "p75": 19.01,
-        "p90": 22.05
+        "p10": 14.23,
+        "p25": 15.41,
+        "median": 16.91,
+        "p75": 18.76,
+        "p90": 22.27
       }
     },
     "20": {
       "horizon": 20,
-      "n": 855,
-      "basis": "percentile VIX 0.50 ±0.10, contango",
-      "p10": -22.2,
-      "p25": -12.95,
-      "median": -2.67,
-      "p75": 11.23,
-      "p90": 30.58,
-      "prob_up": 0.4386,
-      "vix_now": 17.39,
+      "n": 870,
+      "basis": "percentile VIX 0.44 ±0.10, contango",
+      "p10": -19.88,
+      "p25": -11.11,
+      "median": -0.75,
+      "p75": 12.53,
+      "p90": 33.42,
+      "prob_up": 0.4816,
+      "vix_now": 17.0,
       "levels": {
-        "p10": 13.93,
-        "p25": 15.28,
-        "median": 16.93,
-        "p75": 19.46,
-        "p90": 23.61
+        "p10": 13.94,
+        "p25": 15.21,
+        "median": 16.87,
+        "p75": 19.27,
+        "p90": 23.75
       }
     }
   },
   "reliability": {
     "horizon": 20,
-    "accuracy": 0.6016,
-    "baseline": 0.5273,
-    "edge": 0.0743,
+    "accuracy": 0.6019,
+    "baseline": 0.5277,
+    "edge": 0.0742,
     "significant": true,
-    "ci_low": 0.5624,
-    "ci_high": 0.6413,
-    "n_oos": 3554,
+    "ci_low": 0.5598,
+    "ci_high": 0.6399,
+    "n_oos": 3559,
     "effective_n": 178,
     "fwd_up": 8.447,
-    "fwd_down": -2.499,
-    "spread": 10.946,
-    "spread_ex_crisis": 10.899,
+    "fwd_down": -2.532,
+    "spread": 10.98,
+    "spread_ex_crisis": 10.933,
     "vrp_gate_validated": false,
     "oos_start": "2012-11-14",
-    "oos_end": "2026-11-13",
-    "asof": "2026-12-11"
+    "oos_end": "2026-11-20",
+    "asof": "2026-12-18"
   },
   "event_study": {
     "overbought": {
@@ -314,7 +314,7 @@
           "Std %": 28.08,
           "Hit %": 25.5,
           "PF": 0.29,
-          "Baseline %": -0.03,
+          "Baseline %": -0.04,
           "Excess %": -14.32,
           "CI low %": -21.83,
           "CI high %": -6.09,
@@ -331,7 +331,7 @@
           "Std %": 34.24,
           "Hit %": 14.9,
           "PF": 0.28,
-          "Baseline %": -0.03,
+          "Baseline %": -0.04,
           "Excess %": -18.09,
           "CI low %": -26.83,
           "CI high %": -7.54,
@@ -384,11 +384,11 @@
           "Std %": 2.55,
           "Hit %": 59.6,
           "PF": 2.02,
-          "Baseline %": 0.19,
-          "Excess %": 0.51,
+          "Baseline %": 0.2,
+          "Excess %": 0.5,
           "CI low %": 0.03,
           "CI high %": 1.41,
-          "p-value": 0.153,
+          "p-value": 0.154,
           "Sig": ""
         },
         {
@@ -405,7 +405,7 @@
           "Excess %": 0.12,
           "CI low %": -0.74,
           "CI high %": 1.68,
-          "p-value": 0.851,
+          "p-value": 0.852,
           "Sig": ""
         },
         {
@@ -439,7 +439,7 @@
           "Excess %": 0.63,
           "CI low %": 0.26,
           "CI high %": 5.41,
-          "p-value": 0.634,
+          "p-value": 0.633,
           "Sig": ""
         },
         {
@@ -456,7 +456,7 @@
           "Excess %": 0.33,
           "CI low %": -0.09,
           "CI high %": 7.31,
-          "p-value": 0.8,
+          "p-value": 0.798,
           "Sig": ""
         }
       ]
@@ -477,10 +477,10 @@
           "Hit %": 59.1,
           "PF": 1.99,
           "Baseline %": -0.02,
-          "Excess %": 2.39,
+          "Excess %": 2.4,
           "CI low %": -1.41,
           "CI high %": 6.48,
-          "p-value": 0.237,
+          "p-value": 0.235,
           "Sig": ""
         },
         {
@@ -493,8 +493,8 @@
           "Std %": 25.02,
           "Hit %": 36.4,
           "PF": 2.35,
-          "Baseline %": -0.03,
-          "Excess %": 5.51,
+          "Baseline %": -0.04,
+          "Excess %": 5.52,
           "CI low %": -3.23,
           "CI high %": 17.35,
           "p-value": 0.309,
@@ -510,11 +510,11 @@
           "Std %": 22.57,
           "Hit %": 54.5,
           "PF": 1.91,
-          "Baseline %": -0.03,
-          "Excess %": 5.33,
+          "Baseline %": -0.04,
+          "Excess %": 5.34,
           "CI low %": -3.98,
           "CI high %": 15.42,
-          "p-value": 0.292,
+          "p-value": 0.291,
           "Sig": ""
         },
         {
@@ -531,7 +531,7 @@
           "Excess %": 5.1,
           "CI low %": -6.73,
           "CI high %": 17.83,
-          "p-value": 0.469,
+          "p-value": 0.471,
           "Sig": ""
         },
         {
@@ -548,7 +548,7 @@
           "Excess %": -2.82,
           "CI low %": -12.65,
           "CI high %": 5.65,
-          "p-value": 0.577,
+          "p-value": 0.576,
           "Sig": ""
         }
       ],
@@ -563,11 +563,11 @@
           "Std %": 2.13,
           "Hit %": 63.6,
           "PF": 1.62,
-          "Baseline %": 0.19,
+          "Baseline %": 0.2,
           "Excess %": 0.18,
           "CI low %": -0.5,
           "CI high %": 1.28,
-          "p-value": 0.727,
+          "p-value": 0.73,
           "Sig": ""
         },
         {

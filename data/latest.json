@@ -1,16 +1,16 @@
 {
-  "asof": "2026-12-22",
-  "generated_utc": "2026-12-23T06:54:17+00:00",
+  "asof": "2026-12-23",
+  "generated_utc": "2026-12-24T07:03:19+00:00",
   "freshness": {
     "is_fresh": true,
-    "last_data_date": "2026-12-22",
-    "expected_session": "2026-12-22",
+    "last_data_date": "2026-12-23",
+    "expected_session": "2026-12-23",
     "lag_days": 0
   },
   "data_quality": {
-    "rows": 4841,
+    "rows": 4842,
     "first": "2007-11-13",
-    "last": "2026-12-22",
+    "last": "2026-12-23",
     "anomalies_total": 352,
     "series": [
       "VIX",
@@ -25,49 +25,49 @@
     ]
   },
   "regime": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "regime_idx": 0,
     "regime_label": "Calmo / Contango",
-    "stress_score": 0.1383,
-    "vix": 17.35,
-    "vix3m": 20.13,
-    "vix9d": 15.0,
-    "vvix": 87.35,
-    "ts_ratio": 0.8619,
-    "ts_short": 0.8646,
-    "vix_rank": 0.496,
-    "vvix_rank": 0.0714,
-    "vvix_z": -0.816,
-    "vix_range": 6.57,
-    "realized_vol": 22.36,
-    "vrp_proxy": -5.01,
-    "vrp_proxy_rank": 0.0615,
+    "stress_score": 0.048,
+    "vix": 15.68,
+    "vix3m": 19.16,
+    "vix9d": 12.75,
+    "vvix": 81.53,
+    "ts_ratio": 0.8184,
+    "ts_short": 0.8131,
+    "vix_rank": 0.1905,
+    "vvix_rank": 0.002,
+    "vvix_z": -1.373,
+    "vix_range": 11.61,
+    "realized_vol": 22.17,
+    "vrp_proxy": -6.49,
+    "vrp_proxy_rank": 0.0496,
     "flags": {
       "term_structure": 0.0,
-      "vix_level": 0.496,
-      "vvix": 0.0714,
+      "vix_level": 0.1905,
+      "vvix": 0.002,
       "trend": 0.0
     },
-    "days_in_regime": 4,
+    "days_in_regime": 5,
     "prev_regime_label": "Transizione / Elevato",
     "prev_regime_days": 9
   },
   "vrp": {
     "latest": {
       "method": "EGARCH(1,1,1)-t [sim]",
-      "vix": 17.35,
-      "egarch_cond_ann": 20.82,
-      "egarch_fwd_ann": 20.94,
+      "vix": 15.68,
+      "egarch_cond_ann": 20.64,
+      "egarch_fwd_ann": 19.23,
       "egarch_longrun_ann": 16.82,
-      "har_fwd_ann": 17.51,
-      "consensus_fwd_ann": 19.22,
-      "vrp_egarch": -3.59,
-      "vrp_har": -0.16,
-      "vrp_consensus": -1.87,
-      "vrp": -1.87,
+      "har_fwd_ann": 16.86,
+      "consensus_fwd_ann": 18.04,
+      "vrp_egarch": -3.55,
+      "vrp_har": -1.18,
+      "vrp_consensus": -2.36,
+      "vrp": -2.36,
       "agree": true,
-      "vrp_proxy": -5.01,
-      "vrp_rank": 0.0615,
+      "vrp_proxy": -6.49,
+      "vrp_rank": 0.0496,
       "state": "compresso",
       "rv_estimator": "gk"
     }
@@ -77,59 +77,59 @@
       "5": {
         "p_up_prior": 0.4918,
         "hit_rate_raw": 0.4902,
-        "mean_pct": -2.547,
+        "mean_pct": -2.951,
         "n": 51,
         "tilt": "ribassista (VIX giu')"
       },
       "10": {
-        "p_up_prior": 0.4262,
-        "hit_rate_raw": 0.4118,
-        "mean_pct": -3.616,
+        "p_up_prior": 0.4098,
+        "hit_rate_raw": 0.3922,
+        "mean_pct": -4.934,
         "n": 51,
         "tilt": "ribassista (VIX giu')"
       },
       "20": {
         "p_up_prior": 0.5574,
         "hit_rate_raw": 0.5686,
-        "mean_pct": -0.846,
+        "mean_pct": -0.697,
         "n": 51,
         "tilt": "ribassista (VIX giu')"
       }
     },
     "scan": {
       "5": {
-        "mean_pct": -2.547,
+        "mean_pct": -2.951,
         "hit_rate": 0.49,
         "n": 51
       },
       "10": {
-        "mean_pct": -3.616,
-        "hit_rate": 0.412,
+        "mean_pct": -4.934,
+        "hit_rate": 0.392,
         "n": 51
       },
       "20": {
-        "mean_pct": -0.846,
+        "mean_pct": -0.697,
         "hit_rate": 0.569,
         "n": 51
       },
       "30": {
-        "mean_pct": 7.435,
-        "hit_rate": 0.569,
+        "mean_pct": 7.943,
+        "hit_rate": 0.588,
         "n": 51
       },
       "50": {
-        "mean_pct": 25.931,
-        "hit_rate": 0.686,
+        "mean_pct": 26.053,
+        "hit_rate": 0.667,
         "n": 51
       },
       "consistency": 0.6
     },
-    "current_doy": 356
+    "current_doy": 357
   },
   "forecast": {
     "horizon_primary": 20,
-    "p_up_primary": 0.4459,
-    "p_up_primary_raw": 0.4459,
+    "p_up_primary": 0.6345,
+    "p_up_primary_raw": 0.6345,
     "calibrated": false,
     "calibrated_by_horizon": {
       "5": false,
@@ -137,128 +137,128 @@
       "20": false
     },
     "calibration_note": "RESPINTA: Brier held-out 0.23760 -> 0.23232 (guadagno +0.00528, CI 95% [-0.00295, +0.01403] include lo zero). Sposterebbe le probabilita' di 5.5% senza guadagno dimostrabile: si usa la probabilita' grezza.",
-    "direction": "VIX giu'",
+    "direction": "VIX su",
     "per_horizon": {
       "5": {
-        "p_up": 0.446,
-        "p_up_raw": 0.446,
-        "p_cond": 0.446,
+        "p_up": 0.5994,
+        "p_up_raw": 0.5994,
+        "p_cond": 0.5994,
         "p_prior": 0.4918,
-        "bucket": "mid|contango",
-        "n_bucket": 2570,
-        "direction": "VIX giu'",
+        "bucket": "low|contango",
+        "n_bucket": 1239,
+        "direction": "VIX su",
         "calibrated": false
       },
       "10": {
-        "p_up": 0.4578,
-        "p_up_raw": 0.4578,
-        "p_cond": 0.4578,
-        "p_prior": 0.4262,
-        "bucket": "mid|contango",
-        "n_bucket": 2569,
-        "direction": "VIX giu'",
+        "p_up": 0.6178,
+        "p_up_raw": 0.6178,
+        "p_cond": 0.6178,
+        "p_prior": 0.4098,
+        "bucket": "low|contango",
+        "n_bucket": 1239,
+        "direction": "VIX su",
         "calibrated": false
       },
       "20": {
-        "p_up": 0.4459,
-        "p_up_raw": 0.4459,
-        "p_cond": 0.4459,
+        "p_up": 0.6345,
+        "p_up_raw": 0.6345,
+        "p_cond": 0.6345,
         "p_prior": 0.5574,
-        "bucket": "mid|contango",
-        "n_bucket": 2566,
-        "direction": "VIX giu'",
+        "bucket": "low|contango",
+        "n_bucket": 1239,
+        "direction": "VIX su",
         "calibrated": false
       }
     },
     "conviction": {
-      "score": 0.724,
-      "label": "MEDIA",
-      "edge": 0.386,
+      "score": 0.822,
+      "label": "ALTA",
+      "edge": 0.961,
       "agreement": 1.0,
-      "stability": 1.0,
+      "stability": 0.2,
       "components_note": "edge = distanza dal 50%; agreement = orizzonti concordi; stability = persistenza del segno negli ultimi 5 giorni"
     },
     "operational": {
-      "bias": "FLAT",
-      "conviction": "NULLA",
-      "conviction_score": 0.724,
-      "rationale": "posterior dentro la banda neutra (±7%): nessun edge direzionale, il modello si astiene.",
+      "bias": "LONG_VOL",
+      "conviction": "ALTA",
+      "conviction_score": 0.822,
+      "rationale": "edge direzionale rialzista sul VIX con convessita' conveniente o rischio-spike.",
       "vrp_validated": false
     },
     "cond_detail": {
       "5": {
-        "base_rate": 0.4607,
-        "bucket": "mid|contango",
-        "n": 2570
+        "base_rate": 0.4606,
+        "bucket": "low|contango",
+        "n": 1239
       },
       "10": {
-        "base_rate": 0.4595,
-        "bucket": "mid|contango",
-        "n": 2569
+        "base_rate": 0.4594,
+        "bucket": "low|contango",
+        "n": 1239
       },
       "20": {
-        "base_rate": 0.4545,
-        "bucket": "mid|contango",
-        "n": 2566
+        "base_rate": 0.4544,
+        "bucket": "low|contango",
+        "n": 1239
       }
     }
   },
   "analogues": {
     "5": {
       "horizon": 5,
-      "n": 867,
-      "basis": "percentile VIX 0.50 ±0.10, contango",
-      "p10": -15.63,
-      "p25": -8.73,
-      "median": -1.91,
-      "p75": 6.64,
-      "p90": 17.91,
-      "prob_up": 0.4279,
-      "vix_now": 17.35,
+      "n": 898,
+      "basis": "percentile VIX 0.19 ±0.10, contango",
+      "p10": -10.51,
+      "p25": -5.34,
+      "median": 0.5,
+      "p75": 8.47,
+      "p90": 17.02,
+      "prob_up": 0.5245,
+      "vix_now": 15.68,
       "levels": {
-        "p10": 14.84,
-        "p25": 15.9,
-        "median": 17.02,
-        "p75": 18.54,
-        "p90": 20.75
+        "p10": 14.12,
+        "p25": 14.86,
+        "median": 15.76,
+        "p75": 17.07,
+        "p90": 18.59
       }
     },
     "10": {
       "horizon": 10,
-      "n": 867,
-      "basis": "percentile VIX 0.50 ±0.10, contango",
-      "p10": -20.42,
-      "p25": -11.92,
-      "median": -2.29,
-      "p75": 9.05,
-      "p90": 23.85,
-      "prob_up": 0.4406,
-      "vix_now": 17.35,
+      "n": 898,
+      "basis": "percentile VIX 0.19 ±0.10, contango",
+      "p10": -11.79,
+      "p25": -5.98,
+      "median": 2.36,
+      "p75": 12.63,
+      "p90": 23.45,
+      "prob_up": 0.5646,
+      "vix_now": 15.68,
       "levels": {
-        "p10": 14.15,
-        "p25": 15.4,
-        "median": 16.96,
-        "p75": 18.99,
-        "p90": 22.02
+        "p10": 13.94,
+        "p25": 14.77,
+        "median": 16.05,
+        "p75": 17.79,
+        "p90": 19.82
       }
     },
     "20": {
       "horizon": 20,
-      "n": 867,
-      "basis": "percentile VIX 0.50 ±0.10, contango",
-      "p10": -21.84,
-      "p25": -12.95,
-      "median": -2.44,
-      "p75": 11.39,
-      "p90": 30.78,
-      "prob_up": 0.4429,
-      "vix_now": 17.35,
+      "n": 898,
+      "basis": "percentile VIX 0.19 ±0.10, contango",
+      "p10": -15.18,
+      "p25": -8.75,
+      "median": 1.28,
+      "p75": 14.83,
+      "p90": 30.9,
+      "prob_up": 0.5334,
+      "vix_now": 15.68,
       "levels": {
-        "p10": 13.95,
-        "p25": 15.24,
-        "median": 16.93,
-        "p75": 19.44,
-        "p90": 23.6
+        "p10": 13.47,
+        "p25": 14.37,
+        "median": 15.88,
+        "p75": 18.19,
+        "p90": 21.36
       }
     }
   },
@@ -297,8 +297,8 @@
           "Std %": 17.26,
           "Hit %": 23.4,
           "PF": 0.16,
-          "Baseline %": -0.03,
-          "Excess %": -11.32,
+          "Baseline %": -0.04,
+          "Excess %": -11.31,
           "CI low %": -16.38,
           "CI high %": -6.64,
           "p-value": 0.0,
@@ -314,7 +314,7 @@
           "Std %": 28.08,
           "Hit %": 25.5,
           "PF": 0.29,
-          "Baseline %": -0.04,
+          "Baseline %": -0.05,
           "Excess %": -14.31,
           "CI low %": -21.83,
           "CI high %": -6.09,
@@ -331,8 +331,8 @@
           "Std %": 34.24,
           "Hit %": 14.9,
           "PF": 0.28,
-          "Baseline %": -0.05,
-          "Excess %": -18.08,
+          "Baseline %": -0.06,
+          "Excess %": -18.06,
           "CI low %": -26.83,
           "CI high %": -7.54,
           "p-value": 0.0,
@@ -365,7 +365,7 @@
           "Std %": 33.5,
           "Hit %": 24.4,
           "PF": 0.17,
-          "Baseline %": -0.58,
+          "Baseline %": -0.57,
           "Excess %": -22.83,
           "CI low %": -31.65,
           "CI high %": -14.45,
@@ -453,10 +453,10 @@
           "Hit %": 68.9,
           "PF": 2.73,
           "Baseline %": 3.7,
-          "Excess %": 0.33,
+          "Excess %": 0.34,
           "CI low %": -0.09,
           "CI high %": 7.31,
-          "p-value": 0.798,
+          "p-value": 0.797,
           "Sig": ""
         }
       ]
@@ -476,8 +476,8 @@
           "Std %": 9.71,
           "Hit %": 59.1,
           "PF": 1.99,
-          "Baseline %": -0.03,
-          "Excess %": 2.41,
+          "Baseline %": -0.04,
+          "Excess %": 2.42,
           "CI low %": -1.41,
           "CI high %": 6.48,
           "p-value": 0.235,
@@ -493,8 +493,8 @@
           "Std %": 25.02,
           "Hit %": 36.4,
           "PF": 2.35,
-          "Baseline %": -0.04,
-          "Excess %": 5.52,
+          "Baseline %": -0.05,
+          "Excess %": 5.53,
           "CI low %": -3.23,
           "CI high %": 17.35,
           "p-value": 0.309,
@@ -510,11 +510,11 @@
           "Std %": 22.57,
           "Hit %": 54.5,
           "PF": 1.91,
-          "Baseline %": -0.05,
-          "Excess %": 5.35,
+          "Baseline %": -0.06,
+          "Excess %": 5.36,
           "CI low %": -3.98,
           "CI high %": 15.42,
-          "p-value": 0.288,
+          "p-value": 0.287,
           "Sig": ""
         },
         {
@@ -544,7 +544,7 @@
           "Std %": 26.13,
           "Hit %": 38.1,
           "PF": 0.69,
-          "Baseline %": -0.58,
+          "Baseline %": -0.57,
           "Excess %": -2.82,
           "CI low %": -12.65,
           "CI high %": 5.65,
@@ -584,7 +584,7 @@
           "Excess %": -0.3,
           "CI low %": -1.55,
           "CI high %": 1.51,
-          "p-value": 0.734,
+          "p-value": 0.733,
           "Sig": ""
         },
         {
@@ -615,7 +615,7 @@
           "Hit %": 72.7,
           "PF": 3.35,
           "Baseline %": 2.4,
-          "Excess %": 0.73,
+          "Excess %": 0.74,
           "CI low %": 0.5,
           "CI high %": 5.5,
           "p-value": 0.518,
@@ -632,7 +632,7 @@
           "Hit %": 81.0,
           "PF": 5.84,
           "Baseline %": 3.7,
-          "Excess %": 1.55,
+          "Excess %": 1.56,
           "CI low %": 2.53,
           "CI high %": 7.82,
           "p-value": 0.267,

@@ -1,9 +1,9 @@
 {
-  "asof": "2026-12-23",
+  "asof": "2026-12-24",
   "regime_idx": 0,
   "bias": "LONG_VOL",
   "conviction": "ALTA",
   "p_up_primary": 0.6345,
-  "last_run_utc": "2026-12-24T07:03:19+00:00",
+  "last_run_utc": "2026-12-25T07:25:28+00:00",
   "last_alert_utc": "2026-12-24T07:03:19+00:00"
 }
